@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CHESSVERSE",
+    "slug": "chessverse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#10131F",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chessverse.app"
+    },
+    "android": {
+      "package": "com.chessverse.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#10131F",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

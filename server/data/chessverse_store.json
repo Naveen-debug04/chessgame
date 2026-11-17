@@ -1,0 +1,2352 @@
+{
+  "users": {
+    "usr_demo_1": {
+      "id": "usr_demo_1",
+      "_id": "usr_demo_1",
+      "username": "AetherKnight",
+      "email": "aether@chessverse.io",
+      "passwordHash": "$2b$08$sKmOxav0Tf78bCJredZ/c.gAmWyJR1NXkBDBfD/tU67zrMh1g/1E.",
+      "avatar": "avatar-1",
+      "title": "Grandmaster",
+      "bio": "Tactical aggression and endgame precision.",
+      "rating": 2340,
+      "bulletRating": 2280,
+      "blitzRating": 2360,
+      "rapidRating": 2340,
+      "gamesPlayed": 142,
+      "wins": 98,
+      "losses": 32,
+      "draws": 12,
+      "friends": [
+        "usr_demo_2"
+      ],
+      "status": "online",
+      "lastActive": "2026-10-28T12:03:42.000Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-09-28T12:03:42.000Z"
+    },
+    "usr_demo_2": {
+      "id": "usr_demo_2",
+      "_id": "usr_demo_2",
+      "username": "ValkyrieGambit",
+      "email": "valkyrie@chessverse.io",
+      "passwordHash": "$2b$08$sKmOxav0Tf78bCJredZ/c.gAmWyJR1NXkBDBfD/tU67zrMh1g/1E.",
+      "avatar": "avatar-2",
+      "title": "International Master",
+      "bio": "Sicilian defense devotee. Never accept early draws.",
+      "rating": 2185,
+      "bulletRating": 2210,
+      "blitzRating": 2185,
+      "rapidRating": 2150,
+      "gamesPlayed": 110,
+      "wins": 72,
+      "losses": 26,
+      "draws": 12,
+      "friends": [
+        "usr_demo_1"
+      ],
+      "status": "online",
+      "lastActive": "2026-10-28T12:03:42.000Z",
+      "preferences": {
+        "boardTheme": "midnight",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-03T12:03:42.000Z"
+    },
+    "usr_demo_3": {
+      "id": "usr_demo_3",
+      "_id": "usr_demo_3",
+      "username": "ShadowBishop",
+      "email": "shadow@chessverse.io",
+      "passwordHash": "$2b$08$sKmOxav0Tf78bCJredZ/c.gAmWyJR1NXkBDBfD/tU67zrMh1g/1E.",
+      "avatar": "avatar-3",
+      "title": "Candidate Master",
+      "bio": "Positional maneuvering in the Queen’s Indian.",
+      "rating": 1940,
+      "bulletRating": 1890,
+      "blitzRating": 1940,
+      "rapidRating": 1960,
+      "gamesPlayed": 85,
+      "wins": 51,
+      "losses": 25,
+      "draws": 9,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-28T11:03:42.000Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-08T12:03:42.000Z"
+    },
+    "usr_demo_4": {
+      "id": "usr_demo_4",
+      "_id": "usr_demo_4",
+      "username": "ZenithRook",
+      "email": "zenith@chessverse.io",
+      "passwordHash": "$2b$08$sKmOxav0Tf78bCJredZ/c.gAmWyJR1NXkBDBfD/tU67zrMh1g/1E.",
+      "avatar": "avatar-4",
+      "title": "Master",
+      "bio": "Calculated sacrifices. Every pawn has a destiny.",
+      "rating": 1820,
+      "bulletRating": 1850,
+      "blitzRating": 1820,
+      "rapidRating": 1790,
+      "gamesPlayed": 64,
+      "wins": 38,
+      "losses": 20,
+      "draws": 6,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-10-28T12:03:42.000Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-13T12:03:42.000Z"
+    },
+    "usr_d7366a60-2": {
+      "id": "usr_d7366a60-2",
+      "_id": "usr_d7366a60-2",
+      "username": "NaveenGrandmaster",
+      "email": "naveen@grandmaster.io",
+      "passwordHash": "$2b$10$/d.HdB4xbT3asNBxYjflZuuqPa3jJNxKxFY1jaoMpYkMPeifGcGRy",
+      "avatar": "avatar-1",
+      "title": "Contender",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-10-28T12:09:02.074Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-28T12:05:36.256Z",
+      "updatedAt": "2026-10-28T12:09:02.074Z"
+    },
+    "6ae2f8439ad6412619e51616": {
+      "id": "6ae2f8439ad6412619e51616",
+      "_id": "6ae2f8439ad6412619e51616",
+      "username": "sravanthi_test",
+      "email": "sravanthi_test@example.com",
+      "passwordHash": "$2b$10$J.alHg.kwJLawqTUDAhHVeNpH1dGrk6JFw0u/rK278T2yCW6KjpaK",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-10-29T07:39:47.561Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-29T07:39:47.358Z",
+      "updatedAt": "2026-10-29T07:39:47.561Z"
+    },
+    "usr_e96b4ea1-7": {
+      "id": "usr_e96b4ea1-7",
+      "_id": "usr_e96b4ea1-7",
+      "username": "klm",
+      "email": "sravanthi@gmail.com",
+      "passwordHash": "$2b$10$INR64M3bf4.YO.qqQLcsveC2ZrjhV/HFvisaHN5x9TA.TZ9g5FNeq",
+      "avatar": "avatar-1",
+      "title": "Contender",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-29T08:44:17.064Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-29T08:17:20.150Z",
+      "updatedAt": "2026-10-29T08:44:17.064Z"
+    },
+    "6ae3077adc42d649241c5d83": {
+      "id": "6ae3077adc42d649241c5d83",
+      "_id": "6ae3077adc42d649241c5d83",
+      "username": "manjunath",
+      "email": "manju@gmail.com",
+      "passwordHash": "$2b$10$xvzof28zvRwrX8LqXWmt9OXKQV/6DC4AfXZmP9Qq71fjewnEVx1Xe",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1232,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 2,
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-29T11:07:18.939Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-29T08:44:42.092Z",
+      "updatedAt": "2026-10-29T11:07:18.940Z"
+    },
+    "6ae333573c23b88a57349047": {
+      "id": "6ae333573c23b88a57349047",
+      "_id": "6ae333573c23b88a57349047",
+      "username": "srav",
+      "phone": "9505645886",
+      "email": "",
+      "passwordHash": "$2b$10$qUjiRTea7QIX7rs7vjurIemUQG47b5uMhsWyLj2nOkRGPajMZh2wK",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-29T12:05:23.538Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-29T11:51:51.130Z",
+      "updatedAt": "2026-10-29T12:05:23.538Z"
+    },
+    "usr_68e9f69d-2": {
+      "id": "usr_68e9f69d-2",
+      "_id": "usr_68e9f69d-2",
+      "username": "Tabrez",
+      "phone": "9876543210",
+      "email": "",
+      "passwordHash": "$2b$10$72sEvRMI7TMMVsGulcNNvupDF8yltu4tNrvN9RMvS/qDJW00QSa3K",
+      "avatar": "avatar-4",
+      "title": "Contender",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-30T16:34:42.605Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-29T12:07:28.161Z",
+      "updatedAt": "2026-10-30T16:34:42.606Z"
+    },
+    "usr_d6ac1601-c": {
+      "id": "usr_d6ac1601-c",
+      "_id": "usr_d6ac1601-c",
+      "username": "PNK",
+      "phone": "7702390244",
+      "email": "",
+      "passwordHash": "$2b$10$EHNN4S3jYaT.Pjb3K7Q/P.L48UtMOhg9bWi.hQSGQRpBuRSS.Ixza",
+      "avatar": "avatar-1",
+      "title": "Contender",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-10-30T16:52:36.006Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T10:53:44.198Z",
+      "updatedAt": "2026-10-30T16:52:36.006Z"
+    },
+    "6ae479b357c99aa8bfca801b": {
+      "id": "6ae479b357c99aa8bfca801b",
+      "_id": "6ae479b357c99aa8bfca801b",
+      "username": "test_db_persist_user",
+      "phone": "9876543299",
+      "email": "",
+      "passwordHash": "$2b$10$yaVFCn8WUbzxyKT29P9tYOJRpCRejliJseBEnhZdVTWINaswUhPyi",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-30T11:04:19.524Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T11:04:19.471Z",
+      "updatedAt": "2026-10-30T11:04:19.524Z"
+    },
+    "6ae479dd57c99aa8bfca801e": {
+      "id": "6ae479dd57c99aa8bfca801e",
+      "_id": "6ae479dd57c99aa8bfca801e",
+      "username": "user_alpha",
+      "phone": "9888877777",
+      "email": "",
+      "passwordHash": "$2b$10$.nnbWcwJHTdZ9HrbygRCS.of6VkRRnrpvs747cjYQ3ylRLMVvLAT.",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-30T11:05:01.308Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T11:05:01.281Z",
+      "updatedAt": "2026-10-30T11:05:01.308Z"
+    },
+    "6ae47a5d2febe4897a699059": {
+      "id": "6ae47a5d2febe4897a699059",
+      "_id": "6ae47a5d2febe4897a699059",
+      "username": "sjdhhdg",
+      "phone": "9879876755",
+      "email": "",
+      "passwordHash": "$2b$10$kxzdHPZzjXSa/DDQkeK/FOKTxTdI/iaudCVq/qbK0zeY5jW/qlo5m",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1232,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 5,
+      "wins": 1,
+      "losses": 4,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-30T16:51:33.461Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T11:07:09.098Z",
+      "updatedAt": "2026-10-30T16:51:33.461Z"
+    },
+    "u_player1": {
+      "id": "u_player1",
+      "_id": "u_player1",
+      "username": "KasparovPro",
+      "phone": "",
+      "email": "",
+      "avatar": "avatar-1",
+      "title": "Contender",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1250,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-10-30T15:57:11.025Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T15:57:11.025Z",
+      "updatedAt": "2026-10-30T15:57:11.025Z"
+    },
+    "u_player2": {
+      "id": "u_player2",
+      "_id": "u_player2",
+      "username": "CarlsenFan",
+      "phone": "",
+      "email": "",
+      "avatar": "avatar-2",
+      "title": "Contender",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1240,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-10-30T15:57:11.028Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T15:57:11.028Z",
+      "updatedAt": "2026-10-30T15:57:11.028Z"
+    },
+    "6ae4c743c337eea1f0dc74c0": {
+      "id": "6ae4c743c337eea1f0dc74c0",
+      "_id": "6ae4c743c337eea1f0dc74c0",
+      "username": "PNK",
+      "phone": "1234567890",
+      "email": "",
+      "passwordHash": "$2b$10$fnpkIdbRLn2uw9drbzANLes3BkO4w.kww8iNl1rtHfpa5x4wBkxou",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1232,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-10-30T16:35:15.253Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-10-30T16:35:15.211Z",
+      "updatedAt": "2026-10-30T16:38:54.516Z"
+    },
+    "6af441375c776d643cdcb1b1": {
+      "id": "6af441375c776d643cdcb1b1",
+      "_id": "6af441375c776d643cdcb1b1",
+      "username": "NaveenKumar",
+      "phone": "7702390244",
+      "email": "",
+      "passwordHash": "$2b$10$5.KKrXOCvXobYOAKMFq2HeX9kt3CiJ8IAES9pJktYG7X8xfY4EDfK",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1232,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "online",
+      "lastActive": "2026-11-11T10:19:49.921Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-11-11T10:19:35.439Z",
+      "updatedAt": "2026-11-11T10:53:01.268Z"
+    }
+  },
+  "games": {
+    "game_demo_sample": {
+      "id": "game_demo_sample",
+      "_id": "game_demo_sample",
+      "whitePlayer": {
+        "id": "usr_demo_1",
+        "username": "AetherKnight",
+        "rating": 2340,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "usr_demo_2",
+        "username": "ValkyrieGambit",
+        "rating": 2185,
+        "avatar": "avatar-2"
+      },
+      "status": "completed",
+      "timeControl": {
+        "name": "Blitz 3+2",
+        "type": "blitz",
+        "initialSeconds": 180,
+        "incrementSeconds": 2
+      },
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "r1bqk2r/pppp1ppp/2n5/4p3/1bB1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 4 5",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1"
+        },
+        {
+          "from": "e7",
+          "to": "e5",
+          "san": "e5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2"
+        },
+        {
+          "from": "g1",
+          "to": "f3",
+          "san": "Nf3",
+          "piece": "n",
+          "color": "w",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2"
+        },
+        {
+          "from": "b8",
+          "to": "c6",
+          "san": "Nc6",
+          "piece": "n",
+          "color": "b",
+          "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3"
+        },
+        {
+          "from": "f1",
+          "to": "c4",
+          "san": "Bc4",
+          "piece": "b",
+          "color": "w",
+          "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3"
+        },
+        {
+          "from": "f8",
+          "to": "b4",
+          "san": "Bb4",
+          "piece": "b",
+          "color": "b",
+          "fen": "r1bqk1nr/pppp1ppp/2n5/4p3/1bB1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4"
+        },
+        {
+          "from": "b1",
+          "to": "c3",
+          "san": "Nc3",
+          "piece": "n",
+          "color": "w",
+          "fen": "r1bqk1nr/pppp1ppp/2n5/4p3/1bB1P3/2N2N2/PPPP1PPP/R1BQK2R b KQkq - 5 4"
+        },
+        {
+          "from": "g8",
+          "to": "f6",
+          "san": "Nf6",
+          "piece": "n",
+          "color": "b",
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/4p3/1bB1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5"
+        }
+      ],
+      "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bb4 4. Nc3 Nf6 1-0",
+      "result": "white",
+      "terminationReason": "checkmate",
+      "ratingChanges": {
+        "white": {
+          "old": 2328,
+          "new": 2340,
+          "diff": 12
+        },
+        "black": {
+          "old": 2197,
+          "new": 2185,
+          "diff": -12
+        }
+      },
+      "whiteTimeLeft": 142000,
+      "blackTimeLeft": 96000,
+      "turn": "w",
+      "gameVersion": 8,
+      "startedAt": "2026-10-28T11:03:42.000Z",
+      "completedAt": "2026-10-28T11:13:42.000Z",
+      "createdAt": "2026-10-28T11:03:42.000Z"
+    },
+    "6ae30788dc42d649241c5d97": {
+      "id": "6ae30788dc42d649241c5d97",
+      "_id": "6ae30788dc42d649241c5d97",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-29T08:44:59.959Z",
+          "whiteTimeLeft": 56402,
+          "blackTimeLeft": 60000
+        }
+      ],
+      "gameVersion": 1,
+      "status": "completed",
+      "turn": "b",
+      "startedAt": "2026-10-29T08:44:56.161Z",
+      "lastMoveAt": "2026-10-29T08:44:59.961Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 *",
+      "result": "white",
+      "terminationReason": "timeout",
+      "spectators": [],
+      "timeControl": {
+        "id": "bullet_1",
+        "name": "Bullet 1+0",
+        "type": "bullet",
+        "initialSeconds": 60,
+        "incrementSeconds": 0,
+        "icon": {},
+        "description": "Ultra fast tactical reflex challenge",
+        "popular": false,
+        "color": "from-amber-500/20 to-amber-700/10 text-amber-400"
+      },
+      "whiteTimeLeft": 56402,
+      "blackTimeLeft": 0,
+      "whitePlayer": {
+        "id": "6ae3077adc42d649241c5d83",
+        "username": "manjunath",
+        "rating": 1200,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      },
+      "updatedAt": "2026-10-29T08:46:00.954Z",
+      "completedAt": "2026-10-29T08:46:00.892Z",
+      "ratingChanges": {
+        "white": {
+          "oldRating": 1200,
+          "newRating": 1232,
+          "change": 32
+        },
+        "black": {
+          "oldRating": 2500,
+          "newRating": 2468,
+          "change": -32
+        }
+      }
+    },
+    "6ae47a6c2febe4897a699065": {
+      "id": "6ae47a6c2febe4897a699065",
+      "_id": "6ae47a6c2febe4897a699065",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T11:07:35.196Z",
+          "whiteTimeLeft": 50093,
+          "blackTimeLeft": 60000
+        }
+      ],
+      "gameVersion": 1,
+      "status": "completed",
+      "turn": "b",
+      "startedAt": "2026-10-30T11:07:24.951Z",
+      "lastMoveAt": "2026-10-30T11:07:35.199Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 *",
+      "result": "white",
+      "terminationReason": "timeout",
+      "spectators": [],
+      "timeControl": {
+        "id": "bullet_1",
+        "name": "Bullet 1+0",
+        "type": "bullet",
+        "initialSeconds": 60,
+        "incrementSeconds": 0,
+        "icon": {},
+        "description": "Ultra fast tactical reflex challenge",
+        "popular": false,
+        "color": "from-amber-500/20 to-amber-700/10 text-amber-400"
+      },
+      "whiteTimeLeft": 50093,
+      "blackTimeLeft": 0,
+      "whitePlayer": {
+        "id": "6ae47a5d2febe4897a699059",
+        "username": "sjdhhdg",
+        "rating": 1200,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      },
+      "updatedAt": "2026-10-30T11:08:36.017Z",
+      "completedAt": "2026-10-30T11:08:35.820Z",
+      "ratingChanges": {
+        "white": {
+          "oldRating": 1200,
+          "newRating": 1232,
+          "change": 32
+        },
+        "black": {
+          "oldRating": 2500,
+          "newRating": 2468,
+          "change": -32
+        }
+      }
+    },
+    "6ae47b9b2febe4897a69908e": {
+      "id": "6ae47b9b2febe4897a69908e",
+      "_id": "6ae47b9b2febe4897a69908e",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "completed",
+      "turn": "w",
+      "startedAt": "2026-10-30T11:12:27.122Z",
+      "lastMoveAt": "2026-10-30T11:12:27.236Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n *",
+      "result": "black",
+      "terminationReason": "timeout",
+      "spectators": [],
+      "timeControl": {
+        "id": "bullet_1",
+        "name": "Bullet 1+0",
+        "type": "bullet",
+        "initialSeconds": 60,
+        "incrementSeconds": 0,
+        "icon": {},
+        "description": "Ultra fast tactical reflex challenge",
+        "popular": false,
+        "color": "from-amber-500/20 to-amber-700/10 text-amber-400"
+      },
+      "whiteTimeLeft": 0,
+      "blackTimeLeft": 60000,
+      "whitePlayer": {
+        "id": "6ae47a5d2febe4897a699059",
+        "username": "sjdhhdg",
+        "rating": 1232,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      },
+      "completedAt": "2026-10-30T11:13:27.943Z",
+      "ratingChanges": {
+        "white": {
+          "oldRating": 1232,
+          "newRating": 1232,
+          "change": 0
+        },
+        "black": {
+          "oldRating": 2500,
+          "newRating": 2500,
+          "change": 0
+        }
+      },
+      "updatedAt": "2026-10-30T11:13:28.111Z"
+    },
+    "game_d9c5f449-a": {
+      "id": "game_d9c5f449-a",
+      "_id": "game_d9c5f449-a",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T15:57:11.039Z",
+          "whiteTimeLeft": 599998,
+          "blackTimeLeft": 600000
+        },
+        {
+          "from": "e7",
+          "to": "e5",
+          "san": "e5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "timestamp": "2026-10-30T15:57:11.043Z",
+          "whiteTimeLeft": 599998,
+          "blackTimeLeft": 599994
+        }
+      ],
+      "gameVersion": 2,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-10-30T15:57:11.031Z",
+      "lastMoveAt": "2026-10-30T15:57:11.045Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 e5 *",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "whitePlayer": {
+        "id": "u_player2",
+        "username": "CarlsenFan",
+        "rating": 1240,
+        "avatar": "avatar-2",
+        "isBot": false
+      },
+      "blackPlayer": {
+        "id": "u_player1",
+        "username": "KasparovPro",
+        "rating": 1250,
+        "avatar": "avatar-1",
+        "isBot": false
+      },
+      "timeControl": {
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0
+      },
+      "whiteTimeLeft": 599998,
+      "blackTimeLeft": 599994,
+      "updatedAt": "2026-10-30T15:57:11.045Z"
+    },
+    "game_1f23abb7-b": {
+      "id": "game_1f23abb7-b",
+      "_id": "game_1f23abb7-b",
+      "moves": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "san": "d4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T15:57:11.050Z",
+          "whiteTimeLeft": 600000,
+          "blackTimeLeft": 600000
+        },
+        {
+          "from": "d7",
+          "to": "d5",
+          "san": "d5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "timestamp": "2026-10-30T15:57:11.542Z",
+          "whiteTimeLeft": 600000,
+          "blackTimeLeft": 599508
+        }
+      ],
+      "gameVersion": 2,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-10-30T15:57:11.048Z",
+      "lastMoveAt": "2026-10-30T15:57:11.546Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 d5 *",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "whitePlayer": {
+        "id": "u_solo1",
+        "username": "LoneRook",
+        "rating": 1200,
+        "avatar": "avatar-3",
+        "isBot": false
+      },
+      "blackPlayer": {
+        "id": "bot_aetherknight",
+        "username": "AetherKnight",
+        "rating": 1225,
+        "avatar": "avatar-1",
+        "isBot": true
+      },
+      "timeControl": {
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0
+      },
+      "whiteTimeLeft": 600000,
+      "blackTimeLeft": 599508,
+      "updatedAt": "2026-10-30T15:57:11.546Z"
+    },
+    "game_room_test_123": {
+      "id": "game_room_test_123",
+      "_id": "game_room_test_123",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "waiting",
+      "turn": "w",
+      "startedAt": "2026-10-30T15:57:12.058Z",
+      "lastMoveAt": "2026-10-30T15:57:12.058Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "roomCode": "DUEL99",
+      "whitePlayer": {
+        "id": "u_player1",
+        "username": "KasparovPro",
+        "rating": 1250,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": null,
+      "timeControl": {
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0
+      }
+    },
+    "bot_d251edd6": {
+      "id": "bot_d251edd6",
+      "_id": "bot_d251edd6",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-10-30T16:16:39.878Z",
+      "lastMoveAt": "2026-10-30T16:16:39.943Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "id": "bullet_1",
+        "name": "Bullet 1+0",
+        "type": "bullet",
+        "initialSeconds": 60,
+        "incrementSeconds": 0,
+        "icon": {},
+        "description": "Ultra fast tactical reflex challenge",
+        "popular": false,
+        "color": "from-amber-500/20 to-amber-700/10 text-amber-400"
+      },
+      "whiteTimeLeft": 60000,
+      "blackTimeLeft": 60000,
+      "whitePlayer": {
+        "id": "6ae47a5d2febe4897a699059",
+        "username": "sjdhhdg",
+        "rating": 1232,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      }
+    },
+    "6ae4c2e7db83c5415eb3ecc9": {
+      "id": "6ae4c2e7db83c5415eb3ecc9",
+      "_id": "6ae4c2e7db83c5415eb3ecc9",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-10-30T16:16:39.878Z",
+      "lastMoveAt": "2026-10-30T16:16:39.947Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "id": "bullet_1",
+        "name": "Bullet 1+0",
+        "type": "bullet",
+        "initialSeconds": 60,
+        "incrementSeconds": 0,
+        "icon": {},
+        "description": "Ultra fast tactical reflex challenge",
+        "popular": false,
+        "color": "from-amber-500/20 to-amber-700/10 text-amber-400"
+      },
+      "whiteTimeLeft": 60000,
+      "blackTimeLeft": 60000,
+      "whitePlayer": {
+        "id": "6ae47a5d2febe4897a699059",
+        "username": "sjdhhdg",
+        "rating": 1232,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      }
+    },
+    "bot_212cac12": {
+      "id": "bot_212cac12",
+      "_id": "bot_212cac12",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T16:17:16.526Z",
+          "whiteTimeLeft": 904680,
+          "blackTimeLeft": 900000
+        }
+      ],
+      "gameVersion": 1,
+      "status": "completed",
+      "turn": "b",
+      "startedAt": "2026-10-30T16:17:11.074Z",
+      "lastMoveAt": "2026-10-30T16:17:16.529Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 *",
+      "result": "black",
+      "terminationReason": "resignation",
+      "spectators": [],
+      "timeControl": {
+        "id": "rapid_15_10",
+        "name": "Rapid 15+10",
+        "type": "rapid",
+        "initialSeconds": 900,
+        "incrementSeconds": 10,
+        "icon": {},
+        "description": "Deep endgame preparation match",
+        "popular": false,
+        "color": "from-purple-500/20 to-purple-800/10 text-purple-400"
+      },
+      "whiteTimeLeft": 904680,
+      "blackTimeLeft": 824654,
+      "whitePlayer": {
+        "id": "6ae47a5d2febe4897a699059",
+        "username": "sjdhhdg",
+        "rating": 1232,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      },
+      "updatedAt": "2026-10-30T16:18:32.583Z",
+      "completedAt": "2026-10-30T16:18:32.542Z",
+      "ratingChanges": {
+        "white": {
+          "oldRating": 1232,
+          "newRating": 1232,
+          "change": 0
+        },
+        "black": {
+          "oldRating": 2500,
+          "newRating": 2500,
+          "change": 0
+        }
+      }
+    },
+    "6ae4c3074373a51211441e9e": {
+      "id": "6ae4c3074373a51211441e9e",
+      "_id": "6ae4c3074373a51211441e9e",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-10-30T16:17:11.074Z",
+      "lastMoveAt": "2026-10-30T16:17:11.121Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "id": "rapid_15_10",
+        "name": "Rapid 15+10",
+        "type": "rapid",
+        "initialSeconds": 900,
+        "incrementSeconds": 10,
+        "icon": {},
+        "description": "Deep endgame preparation match",
+        "popular": false,
+        "color": "from-purple-500/20 to-purple-800/10 text-purple-400"
+      },
+      "whiteTimeLeft": 900000,
+      "blackTimeLeft": 900000,
+      "whitePlayer": {
+        "id": "6ae47a5d2febe4897a699059",
+        "username": "sjdhhdg",
+        "rating": 1232,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      }
+    },
+    "match_7c8b4863-e": {
+      "id": "match_7c8b4863-e",
+      "_id": "match_7c8b4863-e",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-10-30T16:27:37.569Z",
+      "lastMoveAt": "2026-10-30T16:27:37.569Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0
+      },
+      "whiteTimeLeft": 600000,
+      "blackTimeLeft": 600000,
+      "whitePlayer": {
+        "id": "user_tester_99",
+        "username": "MasterPlayer",
+        "rating": 1300,
+        "avatar": "avatar-1",
+        "isBot": false
+      },
+      "blackPlayer": {
+        "id": "usr_demo_1",
+        "username": "AetherKnight",
+        "rating": 2340,
+        "avatar": "avatar-1",
+        "isBot": true
+      }
+    },
+    "match_ab05a623-1": {
+      "id": "match_ab05a623-1",
+      "_id": "match_ab05a623-1",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T16:28:38.483Z",
+          "whiteTimeLeft": 599999,
+          "blackTimeLeft": 600000
+        }
+      ],
+      "gameVersion": 1,
+      "status": "active",
+      "turn": "b",
+      "startedAt": "2026-10-30T16:28:38.466Z",
+      "lastMoveAt": "2026-10-30T16:28:38.487Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 *",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0
+      },
+      "whiteTimeLeft": 599999,
+      "blackTimeLeft": 600000,
+      "whitePlayer": {
+        "id": "user_tester_99",
+        "username": "MasterPlayer",
+        "rating": 1300,
+        "avatar": "avatar-1",
+        "isBot": false
+      },
+      "blackPlayer": {
+        "id": "usr_demo_1",
+        "username": "AetherKnight",
+        "rating": 2340,
+        "avatar": "avatar-1",
+        "isBot": true
+      },
+      "updatedAt": "2026-10-30T16:28:38.487Z"
+    },
+    "match_d9eaa7fa-3": {
+      "id": "match_d9eaa7fa-3",
+      "_id": "match_d9eaa7fa-3",
+      "moves": [
+        {
+          "from": "d2",
+          "to": "d4",
+          "san": "d4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T16:35:30.543Z",
+          "whiteTimeLeft": 595889,
+          "blackTimeLeft": 600000
+        },
+        {
+          "from": "e7",
+          "to": "e5",
+          "san": "e5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+          "timestamp": "2026-10-30T16:35:31.087Z",
+          "whiteTimeLeft": 595889,
+          "blackTimeLeft": 599455
+        },
+        {
+          "from": "d4",
+          "to": "e5",
+          "san": "dxe5",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppp1ppp/8/4P3/8/8/PPP1PPPP/RNBQKBNR b KQkq - 0 2",
+          "timestamp": "2026-10-30T16:35:33.306Z",
+          "whiteTimeLeft": 593669,
+          "blackTimeLeft": 599455
+        },
+        {
+          "from": "f8",
+          "to": "b4",
+          "san": "Bb4+",
+          "piece": "b",
+          "color": "b",
+          "fen": "rnbqk1nr/pppp1ppp/8/4P3/1b6/8/PPP1PPPP/RNBQKBNR w KQkq - 1 3",
+          "timestamp": "2026-10-30T16:35:33.896Z",
+          "whiteTimeLeft": 593669,
+          "blackTimeLeft": 598866
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "san": "c3",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqk1nr/pppp1ppp/8/4P3/1b6/2P5/PP2PPPP/RNBQKBNR b KQkq - 0 3",
+          "timestamp": "2026-10-30T16:35:36.706Z",
+          "whiteTimeLeft": 590859,
+          "blackTimeLeft": 598866
+        },
+        {
+          "from": "b4",
+          "to": "c3",
+          "san": "Bxc3+",
+          "piece": "b",
+          "color": "b",
+          "fen": "rnbqk1nr/pppp1ppp/8/4P3/8/2b5/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+          "timestamp": "2026-10-30T16:35:37.320Z",
+          "whiteTimeLeft": 590859,
+          "blackTimeLeft": 598251
+        },
+        {
+          "from": "b1",
+          "to": "c3",
+          "san": "Nxc3",
+          "piece": "n",
+          "color": "w",
+          "fen": "rnbqk1nr/pppp1ppp/8/4P3/8/2N5/PP2PPPP/R1BQKBNR b KQkq - 0 4",
+          "timestamp": "2026-10-30T16:35:41.363Z",
+          "whiteTimeLeft": 586816,
+          "blackTimeLeft": 598251
+        },
+        {
+          "from": "f7",
+          "to": "f5",
+          "san": "f5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqk1nr/pppp2pp/8/4Pp2/8/2N5/PP2PPPP/R1BQKBNR w KQkq f6 0 5",
+          "timestamp": "2026-10-30T16:35:41.931Z",
+          "whiteTimeLeft": 586816,
+          "blackTimeLeft": 597684
+        },
+        {
+          "from": "e2",
+          "to": "e3",
+          "san": "e3",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqk1nr/pppp2pp/8/4Pp2/8/2N1P3/PP3PPP/R1BQKBNR b KQkq - 0 5",
+          "timestamp": "2026-10-30T16:35:46.428Z",
+          "whiteTimeLeft": 582319,
+          "blackTimeLeft": 597684
+        },
+        {
+          "from": "f5",
+          "to": "f4",
+          "san": "f4",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqk1nr/pppp2pp/8/4P3/5p2/2N1P3/PP3PPP/R1BQKBNR w KQkq - 0 6",
+          "timestamp": "2026-10-30T16:35:46.950Z",
+          "whiteTimeLeft": 582319,
+          "blackTimeLeft": 597162
+        },
+        {
+          "from": "e3",
+          "to": "f4",
+          "san": "exf4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqk1nr/pppp2pp/8/4P3/5P2/2N5/PP3PPP/R1BQKBNR b KQkq - 0 6",
+          "timestamp": "2026-10-30T16:35:49.741Z",
+          "whiteTimeLeft": 579527,
+          "blackTimeLeft": 597162
+        },
+        {
+          "from": "d7",
+          "to": "d5",
+          "san": "d5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqk1nr/ppp3pp/8/3pP3/5P2/2N5/PP3PPP/R1BQKBNR w KQkq d6 0 7",
+          "timestamp": "2026-10-30T16:35:50.304Z",
+          "whiteTimeLeft": 579527,
+          "blackTimeLeft": 596599
+        },
+        {
+          "from": "f1",
+          "to": "b5",
+          "san": "Bb5+",
+          "piece": "b",
+          "color": "w",
+          "fen": "rnbqk1nr/ppp3pp/8/1B1pP3/5P2/2N5/PP3PPP/R1BQK1NR b KQkq - 1 7",
+          "timestamp": "2026-10-30T16:36:01.228Z",
+          "whiteTimeLeft": 568604,
+          "blackTimeLeft": 596599
+        },
+        {
+          "from": "e8",
+          "to": "e7",
+          "san": "Ke7",
+          "piece": "k",
+          "color": "b",
+          "fen": "rnbq2nr/ppp1k1pp/8/1B1pP3/5P2/2N5/PP3PPP/R1BQK1NR w KQ - 2 8",
+          "timestamp": "2026-10-30T16:36:01.870Z",
+          "whiteTimeLeft": 568604,
+          "blackTimeLeft": 595957
+        },
+        {
+          "from": "d1",
+          "to": "h5",
+          "san": "Qh5",
+          "piece": "q",
+          "color": "w",
+          "fen": "rnbq2nr/ppp1k1pp/8/1B1pP2Q/5P2/2N5/PP3PPP/R1B1K1NR b KQ - 3 8",
+          "timestamp": "2026-10-30T16:36:07.053Z",
+          "whiteTimeLeft": 563420,
+          "blackTimeLeft": 595957
+        },
+        {
+          "from": "c8",
+          "to": "f5",
+          "san": "Bf5",
+          "piece": "b",
+          "color": "b",
+          "fen": "rn1q2nr/ppp1k1pp/8/1B1pPb1Q/5P2/2N5/PP3PPP/R1B1K1NR w KQ - 4 9",
+          "timestamp": "2026-10-30T16:36:07.749Z",
+          "whiteTimeLeft": 563420,
+          "blackTimeLeft": 595261
+        },
+        {
+          "from": "h5",
+          "to": "f5",
+          "san": "Qxf5",
+          "piece": "q",
+          "color": "w",
+          "fen": "rn1q2nr/ppp1k1pp/8/1B1pPQ2/5P2/2N5/PP3PPP/R1B1K1NR b KQ - 0 9",
+          "timestamp": "2026-10-30T16:36:11.667Z",
+          "whiteTimeLeft": 559502,
+          "blackTimeLeft": 595261
+        },
+        {
+          "from": "c7",
+          "to": "c5",
+          "san": "c5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rn1q2nr/pp2k1pp/8/1BppPQ2/5P2/2N5/PP3PPP/R1B1K1NR w KQ - 0 10",
+          "timestamp": "2026-10-30T16:36:12.249Z",
+          "whiteTimeLeft": 559502,
+          "blackTimeLeft": 594679
+        },
+        {
+          "from": "e5",
+          "to": "e6",
+          "san": "e6",
+          "piece": "p",
+          "color": "w",
+          "fen": "rn1q2nr/pp2k1pp/4P3/1Bpp1Q2/5P2/2N5/PP3PPP/R1B1K1NR b KQ - 0 10",
+          "timestamp": "2026-10-30T16:36:21.633Z",
+          "whiteTimeLeft": 550119,
+          "blackTimeLeft": 594679
+        },
+        {
+          "from": "d5",
+          "to": "d4",
+          "san": "d4",
+          "piece": "p",
+          "color": "b",
+          "fen": "rn1q2nr/pp2k1pp/4P3/1Bp2Q2/3p1P2/2N5/PP3PPP/R1B1K1NR w KQ - 0 11",
+          "timestamp": "2026-10-30T16:36:22.153Z",
+          "whiteTimeLeft": 550119,
+          "blackTimeLeft": 594158
+        },
+        {
+          "from": "c3",
+          "to": "d5",
+          "san": "Nd5+",
+          "piece": "n",
+          "color": "w",
+          "fen": "rn1q2nr/pp2k1pp/4P3/1BpN1Q2/3p1P2/8/PP3PPP/R1B1K1NR b KQ - 1 11",
+          "timestamp": "2026-10-30T16:36:25.305Z",
+          "whiteTimeLeft": 546968,
+          "blackTimeLeft": 594158
+        },
+        {
+          "from": "d8",
+          "to": "d5",
+          "san": "Qxd5",
+          "piece": "q",
+          "color": "b",
+          "fen": "rn4nr/pp2k1pp/4P3/1Bpq1Q2/3p1P2/8/PP3PPP/R1B1K1NR w KQ - 0 12",
+          "timestamp": "2026-10-30T16:36:26.096Z",
+          "whiteTimeLeft": 546968,
+          "blackTimeLeft": 593367
+        },
+        {
+          "from": "f5",
+          "to": "d5",
+          "san": "Qxd5",
+          "piece": "q",
+          "color": "w",
+          "fen": "rn4nr/pp2k1pp/4P3/1BpQ4/3p1P2/8/PP3PPP/R1B1K1NR b KQ - 0 12",
+          "timestamp": "2026-10-30T16:36:28.394Z",
+          "whiteTimeLeft": 544670,
+          "blackTimeLeft": 593367
+        },
+        {
+          "from": "b8",
+          "to": "c6",
+          "san": "Nc6",
+          "piece": "n",
+          "color": "b",
+          "fen": "r5nr/pp2k1pp/2n1P3/1BpQ4/3p1P2/8/PP3PPP/R1B1K1NR w KQ - 1 13",
+          "timestamp": "2026-10-30T16:36:28.849Z",
+          "whiteTimeLeft": 544670,
+          "blackTimeLeft": 592912
+        },
+        {
+          "from": "d5",
+          "to": "d7",
+          "san": "Qd7+",
+          "piece": "q",
+          "color": "w",
+          "fen": "r5nr/pp1Qk1pp/2n1P3/1Bp5/3p1P2/8/PP3PPP/R1B1K1NR b KQ - 2 13",
+          "timestamp": "2026-10-30T16:36:32.630Z",
+          "whiteTimeLeft": 540889,
+          "blackTimeLeft": 592912
+        },
+        {
+          "from": "e7",
+          "to": "f6",
+          "san": "Kf6",
+          "piece": "k",
+          "color": "b",
+          "fen": "r5nr/pp1Q2pp/2n1Pk2/1Bp5/3p1P2/8/PP3PPP/R1B1K1NR w KQ - 3 14",
+          "timestamp": "2026-10-30T16:36:33.319Z",
+          "whiteTimeLeft": 540889,
+          "blackTimeLeft": 592223
+        },
+        {
+          "from": "g1",
+          "to": "f3",
+          "san": "Nf3",
+          "piece": "n",
+          "color": "w",
+          "fen": "r5nr/pp1Q2pp/2n1Pk2/1Bp5/3p1P2/5N2/PP3PPP/R1B1K2R b KQ - 4 14",
+          "timestamp": "2026-10-30T16:36:42.582Z",
+          "whiteTimeLeft": 531626,
+          "blackTimeLeft": 592223
+        },
+        {
+          "from": "c5",
+          "to": "c4",
+          "san": "c4",
+          "piece": "p",
+          "color": "b",
+          "fen": "r5nr/pp1Q2pp/2n1Pk2/1B6/2pp1P2/5N2/PP3PPP/R1B1K2R w KQ - 0 15",
+          "timestamp": "2026-10-30T16:36:43.083Z",
+          "whiteTimeLeft": 531626,
+          "blackTimeLeft": 591722
+        },
+        {
+          "from": "h2",
+          "to": "h4",
+          "san": "h4",
+          "piece": "p",
+          "color": "w",
+          "fen": "r5nr/pp1Q2pp/2n1Pk2/1B6/2pp1P1P/5N2/PP3PP1/R1B1K2R b KQ - 0 15",
+          "timestamp": "2026-10-30T16:36:50.775Z",
+          "whiteTimeLeft": 523934,
+          "blackTimeLeft": 591722
+        },
+        {
+          "from": "f6",
+          "to": "f5",
+          "san": "Kf5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r5nr/pp1Q2pp/2n1P3/1B3k2/2pp1P1P/5N2/PP3PP1/R1B1K2R w KQ - 1 16",
+          "timestamp": "2026-10-30T16:36:51.597Z",
+          "whiteTimeLeft": 523934,
+          "blackTimeLeft": 590899
+        },
+        {
+          "from": "d7",
+          "to": "f7",
+          "san": "Qf7+",
+          "piece": "q",
+          "color": "w",
+          "fen": "r5nr/pp3Qpp/2n1P3/1B3k2/2pp1P1P/5N2/PP3PP1/R1B1K2R b KQ - 2 16",
+          "timestamp": "2026-10-30T16:36:59.434Z",
+          "whiteTimeLeft": 516097,
+          "blackTimeLeft": 590899
+        },
+        {
+          "from": "f5",
+          "to": "e4",
+          "san": "Ke4",
+          "piece": "k",
+          "color": "b",
+          "fen": "r5nr/pp3Qpp/2n1P3/1B6/2ppkP1P/5N2/PP3PP1/R1B1K2R w KQ - 3 17",
+          "timestamp": "2026-10-30T16:37:00.006Z",
+          "whiteTimeLeft": 516097,
+          "blackTimeLeft": 590327
+        },
+        {
+          "from": "b5",
+          "to": "c6",
+          "san": "Bxc6+",
+          "piece": "b",
+          "color": "w",
+          "fen": "r5nr/pp3Qpp/2B1P3/8/2ppkP1P/5N2/PP3PP1/R1B1K2R b KQ - 0 17",
+          "timestamp": "2026-10-30T16:37:04.376Z",
+          "whiteTimeLeft": 511728,
+          "blackTimeLeft": 590327
+        },
+        {
+          "from": "b7",
+          "to": "c6",
+          "san": "bxc6",
+          "piece": "p",
+          "color": "b",
+          "fen": "r5nr/p4Qpp/2p1P3/8/2ppkP1P/5N2/PP3PP1/R1B1K2R w KQ - 0 18",
+          "timestamp": "2026-10-30T16:37:04.977Z",
+          "whiteTimeLeft": 511728,
+          "blackTimeLeft": 589725
+        },
+        {
+          "from": "f3",
+          "to": "g5",
+          "san": "Ng5+",
+          "piece": "n",
+          "color": "w",
+          "fen": "r5nr/p4Qpp/2p1P3/6N1/2ppkP1P/8/PP3PP1/R1B1K2R b KQ - 1 18",
+          "timestamp": "2026-10-30T16:37:10.251Z",
+          "whiteTimeLeft": 506455,
+          "blackTimeLeft": 589725
+        },
+        {
+          "from": "e4",
+          "to": "d5",
+          "san": "Kd5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r5nr/p4Qpp/2p1P3/3k2N1/2pp1P1P/8/PP3PP1/R1B1K2R w KQ - 2 19",
+          "timestamp": "2026-10-30T16:37:10.712Z",
+          "whiteTimeLeft": 506455,
+          "blackTimeLeft": 589264
+        },
+        {
+          "from": "e6",
+          "to": "e7",
+          "san": "e7+",
+          "piece": "p",
+          "color": "w",
+          "fen": "r5nr/p3PQpp/2p5/3k2N1/2pp1P1P/8/PP3PP1/R1B1K2R b KQ - 0 19",
+          "timestamp": "2026-10-30T16:37:13.880Z",
+          "whiteTimeLeft": 503287,
+          "blackTimeLeft": 589264
+        },
+        {
+          "from": "d5",
+          "to": "c5",
+          "san": "Kc5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r5nr/p3PQpp/2p5/2k3N1/2pp1P1P/8/PP3PP1/R1B1K2R w KQ - 1 20",
+          "timestamp": "2026-10-30T16:37:14.380Z",
+          "whiteTimeLeft": 503287,
+          "blackTimeLeft": 588763
+        },
+        {
+          "from": "f7",
+          "to": "g7",
+          "san": "Qxg7",
+          "piece": "q",
+          "color": "w",
+          "fen": "r5nr/p3P1Qp/2p5/2k3N1/2pp1P1P/8/PP3PP1/R1B1K2R b KQ - 0 20",
+          "timestamp": "2026-10-30T16:37:19.388Z",
+          "whiteTimeLeft": 498280,
+          "blackTimeLeft": 588763
+        },
+        {
+          "from": "g8",
+          "to": "e7",
+          "san": "Nxe7",
+          "piece": "n",
+          "color": "b",
+          "fen": "r6r/p3n1Qp/2p5/2k3N1/2pp1P1P/8/PP3PP1/R1B1K2R w KQ - 0 21",
+          "timestamp": "2026-10-30T16:37:19.857Z",
+          "whiteTimeLeft": 498280,
+          "blackTimeLeft": 588294
+        },
+        {
+          "from": "g7",
+          "to": "e7",
+          "san": "Qxe7+",
+          "piece": "q",
+          "color": "w",
+          "fen": "r6r/p3Q2p/2p5/2k3N1/2pp1P1P/8/PP3PP1/R1B1K2R b KQ - 0 21",
+          "timestamp": "2026-10-30T16:37:23.137Z",
+          "whiteTimeLeft": 494999,
+          "blackTimeLeft": 588294
+        },
+        {
+          "from": "c5",
+          "to": "d5",
+          "san": "Kd5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r6r/p3Q2p/2p5/3k2N1/2pp1P1P/8/PP3PP1/R1B1K2R w KQ - 1 22",
+          "timestamp": "2026-10-30T16:37:23.628Z",
+          "whiteTimeLeft": 494999,
+          "blackTimeLeft": 587804
+        },
+        {
+          "from": "e7",
+          "to": "f7",
+          "san": "Qf7+",
+          "piece": "q",
+          "color": "w",
+          "fen": "r6r/p4Q1p/2p5/3k2N1/2pp1P1P/8/PP3PP1/R1B1K2R b KQ - 2 22",
+          "timestamp": "2026-10-30T16:37:28.511Z",
+          "whiteTimeLeft": 490116,
+          "blackTimeLeft": 587804
+        },
+        {
+          "from": "d5",
+          "to": "c5",
+          "san": "Kc5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r6r/p4Q1p/2p5/2k3N1/2pp1P1P/8/PP3PP1/R1B1K2R w KQ - 3 23",
+          "timestamp": "2026-10-30T16:37:29.002Z",
+          "whiteTimeLeft": 490116,
+          "blackTimeLeft": 587313
+        },
+        {
+          "from": "b2",
+          "to": "b4",
+          "san": "b4+",
+          "piece": "p",
+          "color": "w",
+          "fen": "r6r/p4Q1p/2p5/2k3N1/1Ppp1P1P/8/P4PP1/R1B1K2R b KQ b3 0 23",
+          "timestamp": "2026-10-30T16:37:35.594Z",
+          "whiteTimeLeft": 483524,
+          "blackTimeLeft": 587313
+        },
+        {
+          "from": "c4",
+          "to": "b3",
+          "san": "cxb3",
+          "piece": "p",
+          "color": "b",
+          "fen": "r6r/p4Q1p/2p5/2k3N1/3p1P1P/1p6/P4PP1/R1B1K2R w KQ - 0 24",
+          "timestamp": "2026-10-30T16:37:36.037Z",
+          "whiteTimeLeft": 483524,
+          "blackTimeLeft": 586869
+        },
+        {
+          "from": "c1",
+          "to": "a3",
+          "san": "Ba3+",
+          "piece": "b",
+          "color": "w",
+          "fen": "r6r/p4Q1p/2p5/2k3N1/3p1P1P/Bp6/P4PP1/R3K2R b KQ - 1 24",
+          "timestamp": "2026-10-30T16:37:40.435Z",
+          "whiteTimeLeft": 479126,
+          "blackTimeLeft": 586869
+        },
+        {
+          "from": "c5",
+          "to": "b5",
+          "san": "Kb5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r6r/p4Q1p/2p5/1k4N1/3p1P1P/Bp6/P4PP1/R3K2R w KQ - 2 25",
+          "timestamp": "2026-10-30T16:37:40.968Z",
+          "whiteTimeLeft": 479126,
+          "blackTimeLeft": 586337
+        },
+        {
+          "from": "f7",
+          "to": "b7",
+          "san": "Qb7+",
+          "piece": "q",
+          "color": "w",
+          "fen": "r6r/pQ5p/2p5/1k4N1/3p1P1P/Bp6/P4PP1/R3K2R b KQ - 3 25",
+          "timestamp": "2026-10-30T16:37:43.436Z",
+          "whiteTimeLeft": 476657,
+          "blackTimeLeft": 586337
+        },
+        {
+          "from": "b5",
+          "to": "c4",
+          "san": "Kc4",
+          "piece": "k",
+          "color": "b",
+          "fen": "r6r/pQ5p/2p5/6N1/2kp1P1P/Bp6/P4PP1/R3K2R w KQ - 4 26",
+          "timestamp": "2026-10-30T16:37:43.980Z",
+          "whiteTimeLeft": 476657,
+          "blackTimeLeft": 585794
+        },
+        {
+          "from": "g5",
+          "to": "e4",
+          "san": "Ne4",
+          "piece": "n",
+          "color": "w",
+          "fen": "r6r/pQ5p/2p5/8/2kpNP1P/Bp6/P4PP1/R3K2R b KQ - 5 26",
+          "timestamp": "2026-10-30T16:37:46.976Z",
+          "whiteTimeLeft": 473660,
+          "blackTimeLeft": 585794
+        },
+        {
+          "from": "b3",
+          "to": "a2",
+          "san": "bxa2",
+          "piece": "p",
+          "color": "b",
+          "fen": "r6r/pQ5p/2p5/8/2kpNP1P/B7/p4PP1/R3K2R w KQ - 0 27",
+          "timestamp": "2026-10-30T16:37:47.783Z",
+          "whiteTimeLeft": 473660,
+          "blackTimeLeft": 584987
+        },
+        {
+          "from": "e4",
+          "to": "d6",
+          "san": "Nd6+",
+          "piece": "n",
+          "color": "w",
+          "fen": "r6r/pQ5p/2pN4/8/2kp1P1P/B7/p4PP1/R3K2R b KQ - 1 27",
+          "timestamp": "2026-10-30T16:37:52.124Z",
+          "whiteTimeLeft": 469319,
+          "blackTimeLeft": 584987
+        },
+        {
+          "from": "c4",
+          "to": "d5",
+          "san": "Kd5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r6r/pQ5p/2pN4/3k4/3p1P1P/B7/p4PP1/R3K2R w KQ - 2 28",
+          "timestamp": "2026-10-30T16:37:52.878Z",
+          "whiteTimeLeft": 469319,
+          "blackTimeLeft": 584233
+        },
+        {
+          "from": "d6",
+          "to": "f7",
+          "san": "Nf7",
+          "piece": "n",
+          "color": "w",
+          "fen": "r6r/pQ3N1p/2p5/3k4/3p1P1P/B7/p4PP1/R3K2R b KQ - 3 28",
+          "timestamp": "2026-10-30T16:38:02.711Z",
+          "whiteTimeLeft": 459487,
+          "blackTimeLeft": 584233
+        },
+        {
+          "from": "h8",
+          "to": "e8",
+          "san": "Rhe8+",
+          "piece": "r",
+          "color": "b",
+          "fen": "r3r3/pQ3N1p/2p5/3k4/3p1P1P/B7/p4PP1/R3K2R w KQ - 4 29",
+          "timestamp": "2026-10-30T16:38:03.236Z",
+          "whiteTimeLeft": 459487,
+          "blackTimeLeft": 583707
+        },
+        {
+          "from": "e1",
+          "to": "f1",
+          "san": "Kf1",
+          "piece": "k",
+          "color": "w",
+          "fen": "r3r3/pQ3N1p/2p5/3k4/3p1P1P/B7/p4PP1/R4K1R b - - 5 29",
+          "timestamp": "2026-10-30T16:38:27.880Z",
+          "whiteTimeLeft": 434843,
+          "blackTimeLeft": 583707
+        },
+        {
+          "from": "e8",
+          "to": "e1",
+          "san": "Re1+",
+          "piece": "r",
+          "color": "b",
+          "fen": "r7/pQ3N1p/2p5/3k4/3p1P1P/B7/p4PP1/R3rK1R w - - 6 30",
+          "timestamp": "2026-10-30T16:38:28.638Z",
+          "whiteTimeLeft": 434843,
+          "blackTimeLeft": 582950
+        },
+        {
+          "from": "a1",
+          "to": "e1",
+          "san": "Rxe1",
+          "piece": "r",
+          "color": "w",
+          "fen": "r7/pQ3N1p/2p5/3k4/3p1P1P/B7/p4PP1/4RK1R b - - 0 30",
+          "timestamp": "2026-10-30T16:38:31.814Z",
+          "whiteTimeLeft": 431667,
+          "blackTimeLeft": 582950
+        },
+        {
+          "from": "a2",
+          "to": "a1",
+          "promotion": "b",
+          "san": "a1=B",
+          "piece": "p",
+          "color": "b",
+          "fen": "r7/pQ3N1p/2p5/3k4/3p1P1P/B7/5PP1/b3RK1R w - - 0 31",
+          "timestamp": "2026-10-30T16:38:32.602Z",
+          "whiteTimeLeft": 431667,
+          "blackTimeLeft": 582161
+        },
+        {
+          "from": "e1",
+          "to": "a1",
+          "san": "Rxa1",
+          "piece": "r",
+          "color": "w",
+          "fen": "r7/pQ3N1p/2p5/3k4/3p1P1P/B7/5PP1/R4K1R b - - 0 31",
+          "timestamp": "2026-10-30T16:38:34.695Z",
+          "whiteTimeLeft": 429575,
+          "blackTimeLeft": 582161
+        },
+        {
+          "from": "d5",
+          "to": "c4",
+          "san": "Kc4",
+          "piece": "k",
+          "color": "b",
+          "fen": "r7/pQ3N1p/2p5/8/2kp1P1P/B7/5PP1/R4K1R w - - 1 32",
+          "timestamp": "2026-10-30T16:38:35.521Z",
+          "whiteTimeLeft": 429575,
+          "blackTimeLeft": 581334
+        },
+        {
+          "from": "a1",
+          "to": "b1",
+          "san": "Rb1",
+          "piece": "r",
+          "color": "w",
+          "fen": "r7/pQ3N1p/2p5/8/2kp1P1P/B7/5PP1/1R3K1R b - - 2 32",
+          "timestamp": "2026-10-30T16:38:39.371Z",
+          "whiteTimeLeft": 425725,
+          "blackTimeLeft": 581334
+        },
+        {
+          "from": "h7",
+          "to": "h6",
+          "san": "h6",
+          "piece": "p",
+          "color": "b",
+          "fen": "r7/pQ3N2/2p4p/8/2kp1P1P/B7/5PP1/1R3K1R w - - 0 33",
+          "timestamp": "2026-10-30T16:38:39.880Z",
+          "whiteTimeLeft": 425725,
+          "blackTimeLeft": 580826
+        },
+        {
+          "from": "h1",
+          "to": "h3",
+          "san": "Rh3",
+          "piece": "r",
+          "color": "w",
+          "fen": "r7/pQ3N2/2p4p/8/2kp1P1P/B6R/5PP1/1R3K2 b - - 1 33",
+          "timestamp": "2026-10-30T16:38:42.701Z",
+          "whiteTimeLeft": 422903,
+          "blackTimeLeft": 580826
+        },
+        {
+          "from": "c4",
+          "to": "d5",
+          "san": "Kd5",
+          "piece": "k",
+          "color": "b",
+          "fen": "r7/pQ3N2/2p4p/3k4/3p1P1P/B6R/5PP1/1R3K2 w - - 2 34",
+          "timestamp": "2026-10-30T16:38:43.255Z",
+          "whiteTimeLeft": 422903,
+          "blackTimeLeft": 580272
+        },
+        {
+          "from": "h3",
+          "to": "d3",
+          "san": "Rd3",
+          "piece": "r",
+          "color": "w",
+          "fen": "r7/pQ3N2/2p4p/3k4/3p1P1P/B2R4/5PP1/1R3K2 b - - 3 34",
+          "timestamp": "2026-10-30T16:38:46.891Z",
+          "whiteTimeLeft": 419267,
+          "blackTimeLeft": 580272
+        },
+        {
+          "from": "d5",
+          "to": "c4",
+          "san": "Kc4",
+          "piece": "k",
+          "color": "b",
+          "fen": "r7/pQ3N2/2p4p/8/2kp1P1P/B2R4/5PP1/1R3K2 w - - 4 35",
+          "timestamp": "2026-10-30T16:38:47.536Z",
+          "whiteTimeLeft": 419267,
+          "blackTimeLeft": 579627
+        },
+        {
+          "from": "b7",
+          "to": "b3",
+          "san": "Qb3#",
+          "piece": "q",
+          "color": "w",
+          "fen": "r7/p4N2/2p4p/8/2kp1P1P/BQ1R4/5PP1/1R3K2 b - - 5 35",
+          "timestamp": "2026-10-30T16:38:54.442Z",
+          "whiteTimeLeft": 412361,
+          "blackTimeLeft": 579627
+        }
+      ],
+      "gameVersion": 68,
+      "status": "completed",
+      "turn": "w",
+      "startedAt": "2026-10-30T16:35:26.340Z",
+      "lastMoveAt": "2026-10-30T16:38:47.571Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "r7/p4N2/2p4p/8/2kp1P1P/BQ1R4/5PP1/1R3K2 b - - 5 35",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. d4 e5 2. dxe5 Bb4+ 3. c3 Bxc3+ 4. Nxc3 f5 5. e3 f4 6. exf4 d5 7. Bb5+ Ke7 8. Qh5 Bf5 9. Qxf5 c5 10. e6 d4 11. Nd5+ Qxd5 12. Qxd5 Nc6 13. Qd7+ Kf6 14. Nf3 c4 15. h4 Kf5 16. Qf7+ Ke4 17. Bxc6+ bxc6 18. Ng5+ Kd5 19. e7+ Kc5 20. Qxg7 Nxe7 21. Qxe7+ Kd5 22. Qf7+ Kc5 23. b4+ cxb3 24. Ba3+ Kb5 25. Qb7+ Kc4 26. Ne4 bxa2 27. Nd6+ Kd5 28. Nf7 Rhe8+ 29. Kf1 Re1+ 30. Rxe1 a1=B 31. Rxa1 Kc4 32. Rb1 h6 33. Rh3 Kd5 34. Rd3 Kc4 35. Qb3# *",
+      "result": "white",
+      "terminationReason": "checkmate",
+      "spectators": [],
+      "timeControl": {
+        "id": "rapid_10",
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0,
+        "icon": {},
+        "description": "Thoughtful strategic classical battle",
+        "popular": true,
+        "color": "from-indigo-500/20 to-indigo-800/10 text-indigo-400"
+      },
+      "whiteTimeLeft": 412361,
+      "blackTimeLeft": 579627,
+      "whitePlayer": {
+        "id": "6ae4c743c337eea1f0dc74c0",
+        "username": "PNK",
+        "rating": 1200,
+        "avatar": "avatar-1",
+        "isBot": false
+      },
+      "blackPlayer": {
+        "id": "6ae1e724b0e2d470690e077f",
+        "username": "AetherKnight",
+        "rating": 2340,
+        "avatar": "avatar-1",
+        "isBot": true
+      },
+      "updatedAt": "2026-10-30T16:38:54.791Z",
+      "completedAt": "2026-10-30T16:38:54.458Z",
+      "ratingChanges": {
+        "white": {
+          "oldRating": 1200,
+          "newRating": 1232,
+          "change": 32
+        },
+        "black": {
+          "oldRating": 2340,
+          "newRating": 2308,
+          "change": -32
+        }
+      }
+    },
+    "match_ddc008c9-5": {
+      "id": "match_ddc008c9-5",
+      "_id": "match_ddc008c9-5",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-10-30T16:53:43.849Z",
+          "whiteTimeLeft": 0,
+          "blackTimeLeft": 0
+        },
+        {
+          "from": "d7",
+          "to": "d5",
+          "san": "d5",
+          "piece": "p",
+          "color": "b",
+          "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "timestamp": "2026-10-30T16:53:47.710Z",
+          "whiteTimeLeft": 0,
+          "blackTimeLeft": 0
+        },
+        {
+          "from": "e4",
+          "to": "d5",
+          "san": "exd5",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2",
+          "timestamp": "2026-10-30T16:53:48.162Z",
+          "whiteTimeLeft": 0,
+          "blackTimeLeft": 0
+        }
+      ],
+      "gameVersion": 3,
+      "status": "active",
+      "turn": "b",
+      "startedAt": "2026-10-30T16:53:42.332Z",
+      "lastMoveAt": "2026-10-30T16:53:48.166Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 d5 2. exd5 *",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "id": "untimed",
+        "label": "Casual",
+        "sub": "Untimed",
+        "name": "Untimed Casual",
+        "type": "untimed",
+        "initialSeconds": 0,
+        "incrementSeconds": 0,
+        "icon": {}
+      },
+      "whiteTimeLeft": 0,
+      "blackTimeLeft": 0,
+      "whitePlayer": {
+        "id": "6ae1e724b0e2d470690e077f",
+        "username": "AetherKnight",
+        "rating": 2308,
+        "avatar": "avatar-1",
+        "isBot": true
+      },
+      "blackPlayer": {
+        "id": "usr_d6ac1601-c",
+        "username": "PNK",
+        "rating": 1200,
+        "avatar": "avatar-1",
+        "isBot": false
+      },
+      "updatedAt": "2026-10-30T16:53:48.166Z"
+    },
+    "room_92589bea": {
+      "id": "room_92589bea",
+      "_id": "room_92589bea",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "waiting",
+      "turn": "w",
+      "startedAt": "2026-11-11T10:20:13.312Z",
+      "lastMoveAt": "2026-11-11T10:20:13.409Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "roomCode": "YYN98X",
+      "isPrivate": true,
+      "timeControl": {
+        "name": "Untimed Casual",
+        "type": "untimed",
+        "initialSeconds": 0,
+        "incrementSeconds": 0
+      },
+      "whiteTimeLeft": 0,
+      "blackTimeLeft": 0,
+      "whitePlayer": {
+        "id": "6af441375c776d643cdcb1b1",
+        "username": "NaveenKumar",
+        "rating": 1200,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": null
+    },
+    "6af4415d648ed7a24dbc6fdf": {
+      "id": "6af4415d648ed7a24dbc6fdf",
+      "_id": "6af4415d648ed7a24dbc6fdf",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "waiting",
+      "turn": "w",
+      "startedAt": "2026-11-11T10:20:13.312Z",
+      "lastMoveAt": "2026-11-11T10:20:13.412Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "roomCode": "YYN98X",
+      "isPrivate": true,
+      "timeControl": {
+        "name": "Untimed Casual",
+        "type": "untimed",
+        "initialSeconds": 0,
+        "incrementSeconds": 0
+      },
+      "whiteTimeLeft": 0,
+      "blackTimeLeft": 0,
+      "whitePlayer": {
+        "id": "6af441375c776d643cdcb1b1",
+        "username": "NaveenKumar",
+        "rating": 1200,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": null
+    },
+    "bot_686d94c1": {
+      "id": "bot_686d94c1",
+      "_id": "bot_686d94c1",
+      "moves": [
+        {
+          "from": "e2",
+          "to": "e4",
+          "san": "e4",
+          "piece": "p",
+          "color": "w",
+          "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+          "timestamp": "2026-11-11T10:21:12.069Z",
+          "whiteTimeLeft": 594247,
+          "blackTimeLeft": 600000
+        }
+      ],
+      "gameVersion": 1,
+      "status": "completed",
+      "turn": "b",
+      "startedAt": "2026-11-11T10:21:06.140Z",
+      "lastMoveAt": "2026-11-11T10:21:12.070Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+      "pgn": "[Event \"?\"]\n[Site \"?\"]\n[Date \"????.??.??\"]\n[Round \"?\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n1. e4 *",
+      "result": "white",
+      "terminationReason": "timeout",
+      "spectators": [],
+      "timeControl": {
+        "id": "rapid_10",
+        "label": "10 min",
+        "sub": "Rapid",
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0,
+        "icon": {},
+        "popular": true
+      },
+      "whiteTimeLeft": 594247,
+      "blackTimeLeft": 0,
+      "whitePlayer": {
+        "id": "6af441375c776d643cdcb1b1",
+        "username": "NaveenKumar",
+        "rating": 1200,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      },
+      "updatedAt": "2026-11-11T10:53:01.450Z",
+      "completedAt": "2026-11-11T10:53:01.267Z",
+      "ratingChanges": {
+        "white": {
+          "oldRating": 1200,
+          "newRating": 1232,
+          "change": 32
+        },
+        "black": {
+          "oldRating": 2500,
+          "newRating": 2468,
+          "change": -32
+        }
+      }
+    },
+    "6af44192648ed7a24dbc6ff1": {
+      "id": "6af44192648ed7a24dbc6ff1",
+      "_id": "6af44192648ed7a24dbc6ff1",
+      "moves": [],
+      "gameVersion": 0,
+      "status": "active",
+      "turn": "w",
+      "startedAt": "2026-11-11T10:21:06.140Z",
+      "lastMoveAt": "2026-11-11T10:21:06.244Z",
+      "initialFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "currentFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "pgn": "",
+      "result": "*",
+      "terminationReason": "in_progress",
+      "spectators": [],
+      "timeControl": {
+        "id": "rapid_10",
+        "label": "10 min",
+        "sub": "Rapid",
+        "name": "Rapid 10+0",
+        "type": "rapid",
+        "initialSeconds": 600,
+        "incrementSeconds": 0,
+        "icon": {},
+        "popular": true
+      },
+      "whiteTimeLeft": 600000,
+      "blackTimeLeft": 600000,
+      "whitePlayer": {
+        "id": "6af441375c776d643cdcb1b1",
+        "username": "NaveenKumar",
+        "rating": 1200,
+        "avatar": "avatar-1"
+      },
+      "blackPlayer": {
+        "id": "bot_grandmaster",
+        "username": "CHESSVERSE-AI (Grandmaster)",
+        "rating": 2500,
+        "avatar": "avatar-6",
+        "title": "AI"
+      }
+    }
+  },
+  "friendships": {},
+  "notifications": {},
+  "messages": {}
+}

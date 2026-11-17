@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #121316;
+  color: #f8fafc;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Light Mode Overrides */
+html.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.light .bg-verse-navy {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-verse-charcoal {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-verse-surface {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-verse-card {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+html.light .text-verse-ivory {
+  color: #0f172a !important;
+}
+
+html.light .text-verse-slate {
+  color: #64748b !important;
+}
+
+html.light .border-verse-border {
+  border-color: #e2e8f0 !important;
+}
+
+/* Clean Panel - Modern, crisp, solid */
+.glass-panel {
+  background: #181a1f;
+  border: 1px solid #2d313b;
+}
+
+html.light .glass-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+/* Clean Modern Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f4452;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #525866;
+}
+
+/* Chessboard custom square style overrides */
+.chess-square-selected {
+  background-color: rgba(34, 197, 94, 0.35) !important;
+}
+
+.chess-square-legal-dest {
+  position: relative;
+}
+
+.chess-square-legal-dest::after {
+  content: '';
+  position: absolute;
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  background-color: rgba(34, 197, 94, 0.6);
+  pointer-events: none;
+}
+
+.chess-square-legal-capture {
+  position: relative;
+}
+
+.chess-square-legal-capture::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border: 3px solid rgba(239, 68, 68, 0.6);
+  pointer-events: none;
+}
+
+.chess-square-in-check {
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.7) 0%, rgba(239, 68, 68, 0.2) 70%, transparent 100%) !important;
+}
