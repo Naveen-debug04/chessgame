@@ -1,4 +1,6 @@
-const API_URL = import.meta.env.VITE_API_URL !== undefined ? import.meta.env.VITE_API_URL : '/api';
+const configuredApiUrl = import.meta.env.VITE_API_URL?.trim();
+const apiBaseUrl = (configuredApiUrl || '/api').replace(/\/+$/, '') || '/api';
+const API_URL = apiBaseUrl.endsWith('/api') ? apiBaseUrl : `${apiBaseUrl}/api`;
 
 export async function apiRequest(endpoint, options = {}) {
   const token = localStorage.getItem('chessverse_token');
@@ -14,7 +16,7 @@ export async function apiRequest(endpoint, options = {}) {
   };
 
   try {
-    const response = await fetch(`${API_URL}${endpoint}`, config);
+    const response = await fetch(`${API_URL}/${endpoint.replace(/^\/+/, '')}`, config);
     let data;
     const contentType = response.headers.get('content-type') || '';
     if (contentType.includes('application/json')) {

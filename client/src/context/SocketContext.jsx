@@ -4,7 +4,8 @@ import { useAuth } from './AuthContext';
 
 const SocketContext = createContext();
 
-const SOCKET_URL = (import.meta.env.VITE_SOCKET_URL === '/' || !import.meta.env.VITE_SOCKET_URL) ? undefined : import.meta.env.VITE_SOCKET_URL;
+const configuredSocketUrl = import.meta.env.VITE_SOCKET_URL?.trim().replace(/\/+$/, '');
+const SOCKET_URL = configuredSocketUrl && configuredSocketUrl !== '/' ? configuredSocketUrl : undefined;
 
 export function SocketProvider({ children }) {
   const { token, user } = useAuth();
@@ -18,7 +19,7 @@ export function SocketProvider({ children }) {
       reconnection: true,
       reconnectionAttempts: 10,
       reconnectionDelay: 1000,
-      transports: ['websocket', 'polling']
+      transports: ['polling', 'websocket']
     });
 
     newSocket.on('connect', () => {
