@@ -1,13 +1,29 @@
-import express from 'express';
-import { register, login, getMe, updateProfile, logout } from '../controllers/authController.js';
-import { authenticate } from '../middleware/auth.js';
-
+const express = require("express");
 const router = express.Router();
 
-router.post('/register', register);
-router.post('/login', login);
-router.post('/logout', authenticate, logout);
-router.get('/me', authenticate, getMe);
-router.patch('/profile', authenticate, updateProfile);
+// Register API
+router.post("/register", async(req, res) => {
+    try {
+        const { username, phone, password, avatar } = req.body;
 
-export default router;
+        if (!username || !phone || !password) {
+            return res.status(400).json({
+                message: "All fields are required"
+            });
+        }
+
+        // Add your user registration and database logic here
+
+        res.status(201).json({
+            success: true,
+            message: "Registration route is working"
+        });
+
+    } catch (error) {
+        res.status(500).json({
+            message: "Registration failed"
+        });
+    }
+});
+
+module.exports = router;

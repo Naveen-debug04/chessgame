@@ -529,6 +529,36 @@
       },
       "createdAt": "2026-11-11T10:19:35.439Z",
       "updatedAt": "2026-11-11T10:53:01.268Z"
+    },
+    "6afd2a186647fc43fe331d18": {
+      "id": "6afd2a186647fc43fe331d18",
+      "_id": "6afd2a186647fc43fe331d18",
+      "username": "hjk",
+      "phone": "9876543210",
+      "email": "",
+      "passwordHash": "$2b$10$4NxRuf3kHVOvkBlWUePeQeKLqfHN.33pnIFIhKT2eMqGYw1FYcgku",
+      "avatar": "avatar-1",
+      "title": "Grandmaster in Training",
+      "bio": "Ready to write history on the 64 squares.",
+      "rating": 1200,
+      "bulletRating": 1200,
+      "blitzRating": 1200,
+      "rapidRating": 1200,
+      "gamesPlayed": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "friends": [],
+      "status": "offline",
+      "lastActive": "2026-11-18T04:31:20.676Z",
+      "preferences": {
+        "boardTheme": "emerald",
+        "pieceTheme": "standard",
+        "soundEnabled": true,
+        "theme": "dark"
+      },
+      "createdAt": "2026-11-18T04:31:20.594Z",
+      "updatedAt": "2026-11-18T04:31:20.676Z"
     }
   },
   "games": {
